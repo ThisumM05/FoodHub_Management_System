@@ -1,0 +1,455 @@
+﻿using System;
+using System.Data;
+using System.Data.SqlClient;
+using System.Drawing;
+using System.Windows.Forms;
+
+namespace FoodHubManagement
+{
+    partial class CustomersForm
+    {
+        private System.ComponentModel.IContainer components = null;
+        private Panel topPanel;
+        private Panel formPanel;
+        private Panel buttonPanel;
+        private Label titleLabel;
+        private DataGridView customersDataGridView;
+        private GroupBox customerDetailsGroupBox;
+        private Label customerNameLabel;
+        private Label nicLabel;
+        private Label dobLabel;
+        private Label contactLabel;
+        private Label locationLabel;
+        private Label laneLabel;
+        private Label streetLabel;
+        private Label cityLabel;
+        private TextBox customerNameTextBox;
+        private TextBox nicTextBox;
+        private DateTimePicker dobDateTimePicker;
+        private TextBox contactTextBox;
+        private TextBox locationTextBox;
+        private TextBox laneTextBox;
+        private TextBox streetTextBox;
+        private TextBox cityTextBox;
+        private Button addButton;
+        private Button updateButton;
+        private Button deleteButton;
+        private Button clearButton;
+        private Button refreshButton;
+        private Button closeButton;
+        private TextBox searchTextBox;
+        private Label searchLabel;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            this.topPanel = new Panel();
+            this.formPanel = new Panel();
+            this.buttonPanel = new Panel();
+            this.titleLabel = new Label();
+            this.customersDataGridView = new DataGridView();
+            this.customerDetailsGroupBox = new GroupBox();
+            this.customerNameLabel = new Label();
+            this.nicLabel = new Label();
+            this.dobLabel = new Label();
+            this.contactLabel = new Label();
+            this.locationLabel = new Label();
+            this.laneLabel = new Label();
+            this.streetLabel = new Label();
+            this.cityLabel = new Label();
+            this.customerNameTextBox = new TextBox();
+            this.nicTextBox = new TextBox();
+            this.dobDateTimePicker = new DateTimePicker();
+            this.contactTextBox = new TextBox();
+            this.locationTextBox = new TextBox();
+            this.laneTextBox = new TextBox();
+            this.streetTextBox = new TextBox();
+            this.cityTextBox = new TextBox();
+            this.addButton = new Button();
+            this.updateButton = new Button();
+            this.deleteButton = new Button();
+            this.clearButton = new Button();
+            this.refreshButton = new Button();
+            this.closeButton = new Button();
+            this.searchTextBox = new TextBox();
+            this.searchLabel = new Label();
+            
+            this.topPanel.SuspendLayout();
+            this.formPanel.SuspendLayout();
+            this.buttonPanel.SuspendLayout();
+            this.customerDetailsGroupBox.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.customersDataGridView)).BeginInit();
+            this.SuspendLayout();
+
+            // topPanel
+            this.topPanel.BackColor = Color.FromArgb(41, 128, 185);
+            this.topPanel.Controls.Add(this.titleLabel);
+            this.topPanel.Dock = DockStyle.Top;
+            this.topPanel.Location = new Point(0, 0);
+            this.topPanel.Name = "topPanel";
+            this.topPanel.Size = new Size(1000, 60);
+            this.topPanel.TabIndex = 0;
+
+            // titleLabel
+            this.titleLabel.AutoSize = true;
+            this.titleLabel.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
+            this.titleLabel.ForeColor = Color.White;
+            this.titleLabel.Location = new Point(20, 15);
+            this.titleLabel.Name = "titleLabel";
+            this.titleLabel.Size = new Size(250, 32);
+            this.titleLabel.TabIndex = 0;
+            this.titleLabel.Text = "Customer Management";
+
+            // formPanel
+            this.formPanel.BackColor = Color.FromArgb(236, 240, 241);
+            this.formPanel.Controls.Add(this.customersDataGridView);
+            this.formPanel.Controls.Add(this.customerDetailsGroupBox);
+            this.formPanel.Controls.Add(this.searchLabel);
+            this.formPanel.Controls.Add(this.searchTextBox);
+            this.formPanel.Dock = DockStyle.Fill;
+            this.formPanel.Location = new Point(0, 60);
+            this.formPanel.Name = "formPanel";
+            this.formPanel.Size = new Size(1000, 540);
+            this.formPanel.TabIndex = 1;
+
+            // searchLabel
+            this.searchLabel.AutoSize = true;
+            this.searchLabel.Font = new Font("Segoe UI", 10F);
+            this.searchLabel.Location = new Point(20, 20);
+            this.searchLabel.Name = "searchLabel";
+            this.searchLabel.Size = new Size(55, 19);
+            this.searchLabel.TabIndex = 0;
+            this.searchLabel.Text = "Search:";
+
+            // searchTextBox
+            this.searchTextBox.Font = new Font("Segoe UI", 10F);
+            this.searchTextBox.Location = new Point(80, 17);
+            this.searchTextBox.Name = "searchTextBox";
+            this.searchTextBox.Size = new Size(200, 25);
+            this.searchTextBox.TabIndex = 1;
+            this.searchTextBox.TextChanged += new EventHandler(this.searchTextBox_TextChanged);
+
+            // customersDataGridView
+            this.customersDataGridView.AllowUserToAddRows = false;
+            this.customersDataGridView.AllowUserToDeleteRows = false;
+            this.customersDataGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            this.customersDataGridView.BackgroundColor = Color.White;
+            this.customersDataGridView.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.customersDataGridView.Location = new Point(20, 55);
+            this.customersDataGridView.Name = "customersDataGridView";
+            this.customersDataGridView.ReadOnly = true;
+            this.customersDataGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            this.customersDataGridView.Size = new Size(650, 470);
+            this.customersDataGridView.TabIndex = 2;
+            this.customersDataGridView.SelectionChanged += new EventHandler(this.customersDataGridView_SelectionChanged);
+
+            // customerDetailsGroupBox
+            this.customerDetailsGroupBox.BackColor = Color.White;
+            this.customerDetailsGroupBox.Controls.Add(this.cityTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.cityLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.streetTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.streetLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.laneTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.laneLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.locationTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.locationLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.contactTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.contactLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.dobDateTimePicker);
+            this.customerDetailsGroupBox.Controls.Add(this.dobLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.nicTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.nicLabel);
+            this.customerDetailsGroupBox.Controls.Add(this.customerNameTextBox);
+            this.customerDetailsGroupBox.Controls.Add(this.customerNameLabel);
+            this.customerDetailsGroupBox.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            this.customerDetailsGroupBox.Location = new Point(690, 55);
+            this.customerDetailsGroupBox.Name = "customerDetailsGroupBox";
+            this.customerDetailsGroupBox.Size = new Size(290, 400);
+            this.customerDetailsGroupBox.TabIndex = 3;
+            this.customerDetailsGroupBox.TabStop = false;
+            this.customerDetailsGroupBox.Text = "Customer Details";
+
+            // Form fields
+            int labelLeft = 15;
+            int textBoxLeft = 15;
+            int fieldTop = 30;
+            int fieldSpacing = 45;
+
+            // customerNameLabel
+            this.customerNameLabel.AutoSize = true;
+            this.customerNameLabel.Font = new Font("Segoe UI", 9F);
+            this.customerNameLabel.Location = new Point(labelLeft, fieldTop);
+            this.customerNameLabel.Name = "customerNameLabel";
+            this.customerNameLabel.Size = new Size(105, 15);
+            this.customerNameLabel.TabIndex = 0;
+            this.customerNameLabel.Text = "Customer Name:";
+
+            // customerNameTextBox
+            this.customerNameTextBox.Font = new Font("Segoe UI", 9F);
+            this.customerNameTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.customerNameTextBox.Name = "customerNameTextBox";
+            this.customerNameTextBox.Size = new Size(260, 23);
+            this.customerNameTextBox.TabIndex = 1;
+
+            // nicLabel
+            fieldTop += fieldSpacing;
+            this.nicLabel.AutoSize = true;
+            this.nicLabel.Font = new Font("Segoe UI", 9F);
+            this.nicLabel.Location = new Point(labelLeft, fieldTop);
+            this.nicLabel.Name = "nicLabel";
+            this.nicLabel.Size = new Size(31, 15);
+            this.nicLabel.TabIndex = 2;
+            this.nicLabel.Text = "NIC:";
+
+            // nicTextBox
+            this.nicTextBox.Font = new Font("Segoe UI", 9F);
+            this.nicTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.nicTextBox.Name = "nicTextBox";
+            this.nicTextBox.Size = new Size(260, 23);
+            this.nicTextBox.TabIndex = 3;
+
+            // dobLabel
+            fieldTop += fieldSpacing;
+            this.dobLabel.AutoSize = true;
+            this.dobLabel.Font = new Font("Segoe UI", 9F);
+            this.dobLabel.Location = new Point(labelLeft, fieldTop);
+            this.dobLabel.Name = "dobLabel";
+            this.dobLabel.Size = new Size(87, 15);
+            this.dobLabel.TabIndex = 4;
+            this.dobLabel.Text = "Date of Birth:";
+
+            // dobDateTimePicker
+            this.dobDateTimePicker.Font = new Font("Segoe UI", 9F);
+            this.dobDateTimePicker.Format = DateTimePickerFormat.Short;
+            this.dobDateTimePicker.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.dobDateTimePicker.Name = "dobDateTimePicker";
+            this.dobDateTimePicker.Size = new Size(260, 23);
+            this.dobDateTimePicker.TabIndex = 5;
+
+            // contactLabel
+            fieldTop += fieldSpacing;
+            this.contactLabel.AutoSize = true;
+            this.contactLabel.Font = new Font("Segoe UI", 9F);
+            this.contactLabel.Location = new Point(labelLeft, fieldTop);
+            this.contactLabel.Name = "contactLabel";
+            this.contactLabel.Size = new Size(108, 15);
+            this.contactLabel.TabIndex = 6;
+            this.contactLabel.Text = "Contact Number:";
+
+            // contactTextBox
+            this.contactTextBox.Font = new Font("Segoe UI", 9F);
+            this.contactTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.contactTextBox.Name = "contactTextBox";
+            this.contactTextBox.Size = new Size(260, 23);
+            this.contactTextBox.TabIndex = 7;
+
+            // locationLabel
+            fieldTop += fieldSpacing;
+            this.locationLabel.AutoSize = true;
+            this.locationLabel.Font = new Font("Segoe UI", 9F);
+            this.locationLabel.Location = new Point(labelLeft, fieldTop);
+            this.locationLabel.Name = "locationLabel";
+            this.locationLabel.Size = new Size(79, 15);
+            this.locationLabel.TabIndex = 8;
+            this.locationLabel.Text = "Location No:";
+
+            // locationTextBox
+            this.locationTextBox.Font = new Font("Segoe UI", 9F);
+            this.locationTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.locationTextBox.Name = "locationTextBox";
+            this.locationTextBox.Size = new Size(260, 23);
+            this.locationTextBox.TabIndex = 9;
+
+            // laneLabel
+            fieldTop += fieldSpacing;
+            this.laneLabel.AutoSize = true;
+            this.laneLabel.Font = new Font("Segoe UI", 9F);
+            this.laneLabel.Location = new Point(labelLeft, fieldTop);
+            this.laneLabel.Name = "laneLabel";
+            this.laneLabel.Size = new Size(36, 15);
+            this.laneLabel.TabIndex = 10;
+            this.laneLabel.Text = "Lane:";
+
+            // laneTextBox
+            this.laneTextBox.Font = new Font("Segoe UI", 9F);
+            this.laneTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.laneTextBox.Name = "laneTextBox";
+            this.laneTextBox.Size = new Size(260, 23);
+            this.laneTextBox.TabIndex = 11;
+
+            // streetLabel
+            fieldTop += fieldSpacing;
+            this.streetLabel.AutoSize = true;
+            this.streetLabel.Font = new Font("Segoe UI", 9F);
+            this.streetLabel.Location = new Point(labelLeft, fieldTop);
+            this.streetLabel.Name = "streetLabel";
+            this.streetLabel.Size = new Size(42, 15);
+            this.streetLabel.TabIndex = 12;
+            this.streetLabel.Text = "Street:";
+
+            // streetTextBox
+            this.streetTextBox.Font = new Font("Segoe UI", 9F);
+            this.streetTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.streetTextBox.Name = "streetTextBox";
+            this.streetTextBox.Size = new Size(260, 23);
+            this.streetTextBox.TabIndex = 13;
+
+            // cityLabel
+            fieldTop += fieldSpacing;
+            this.cityLabel.AutoSize = true;
+            this.cityLabel.Font = new Font("Segoe UI", 9F);
+            this.cityLabel.Location = new Point(labelLeft, fieldTop);
+            this.cityLabel.Name = "cityLabel";
+            this.cityLabel.Size = new Size(31, 15);
+            this.cityLabel.TabIndex = 14;
+            this.cityLabel.Text = "City:";
+
+            // cityTextBox
+            this.cityTextBox.Font = new Font("Segoe UI", 9F);
+            this.cityTextBox.Location = new Point(textBoxLeft, fieldTop + 20);
+            this.cityTextBox.Name = "cityTextBox";
+            this.cityTextBox.Size = new Size(260, 23);
+            this.cityTextBox.TabIndex = 15;
+
+            // buttonPanel
+            this.buttonPanel.BackColor = Color.FromArgb(236, 240, 241);
+            this.buttonPanel.Controls.Add(this.closeButton);
+            this.buttonPanel.Controls.Add(this.refreshButton);
+            this.buttonPanel.Controls.Add(this.clearButton);
+            this.buttonPanel.Controls.Add(this.deleteButton);
+            this.buttonPanel.Controls.Add(this.updateButton);
+            this.buttonPanel.Controls.Add(this.addButton);
+            this.buttonPanel.Dock = DockStyle.Bottom;
+            this.buttonPanel.Location = new Point(0, 600);
+            this.buttonPanel.Name = "buttonPanel";
+            this.buttonPanel.Size = new Size(1000, 60);
+            this.buttonPanel.TabIndex = 2;
+
+            // Buttons
+            int buttonLeft = 20;
+            int buttonTop = 15;
+            int buttonWidth = 100;
+            int buttonHeight = 30;
+            int buttonSpacing = 120;
+
+            // addButton
+            this.addButton.BackColor = Color.FromArgb(39, 174, 96);
+            this.addButton.FlatAppearance.BorderSize = 0;
+            this.addButton.FlatStyle = FlatStyle.Flat;
+            this.addButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.addButton.ForeColor = Color.White;
+            this.addButton.Location = new Point(buttonLeft, buttonTop);
+            this.addButton.Name = "addButton";
+            this.addButton.Size = new Size(buttonWidth, buttonHeight);
+            this.addButton.TabIndex = 0;
+            this.addButton.Text = "Add";
+            this.addButton.UseVisualStyleBackColor = false;
+            this.addButton.Click += new EventHandler(this.addButton_Click);
+
+            // updateButton
+            buttonLeft += buttonSpacing;
+            this.updateButton.BackColor = Color.FromArgb(52, 152, 219);
+            this.updateButton.FlatAppearance.BorderSize = 0;
+            this.updateButton.FlatStyle = FlatStyle.Flat;
+            this.updateButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.updateButton.ForeColor = Color.White;
+            this.updateButton.Location = new Point(buttonLeft, buttonTop);
+            this.updateButton.Name = "updateButton";
+            this.updateButton.Size = new Size(buttonWidth, buttonHeight);
+            this.updateButton.TabIndex = 1;
+            this.updateButton.Text = "Update";
+            this.updateButton.UseVisualStyleBackColor = false;
+            this.updateButton.Click += new EventHandler(this.updateButton_Click);
+
+            // deleteButton
+            buttonLeft += buttonSpacing;
+            this.deleteButton.BackColor = Color.FromArgb(231, 76, 60);
+            this.deleteButton.FlatAppearance.BorderSize = 0;
+            this.deleteButton.FlatStyle = FlatStyle.Flat;
+            this.deleteButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.deleteButton.ForeColor = Color.White;
+            this.deleteButton.Location = new Point(buttonLeft, buttonTop);
+            this.deleteButton.Name = "deleteButton";
+            this.deleteButton.Size = new Size(buttonWidth, buttonHeight);
+            this.deleteButton.TabIndex = 2;
+            this.deleteButton.Text = "Delete";
+            this.deleteButton.UseVisualStyleBackColor = false;
+            this.deleteButton.Click += new EventHandler(this.deleteButton_Click);
+
+            // clearButton
+            buttonLeft += buttonSpacing;
+            this.clearButton.BackColor = Color.FromArgb(149, 165, 166);
+            this.clearButton.FlatAppearance.BorderSize = 0;
+            this.clearButton.FlatStyle = FlatStyle.Flat;
+            this.clearButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.clearButton.ForeColor = Color.White;
+            this.clearButton.Location = new Point(buttonLeft, buttonTop);
+            this.clearButton.Name = "clearButton";
+            this.clearButton.Size = new Size(buttonWidth, buttonHeight);
+            this.clearButton.TabIndex = 3;
+            this.clearButton.Text = "Clear";
+            this.clearButton.UseVisualStyleBackColor = false;
+            this.clearButton.Click += new EventHandler(this.clearButton_Click);
+
+            // refreshButton
+            buttonLeft += buttonSpacing;
+            this.refreshButton.BackColor = Color.FromArgb(155, 89, 182);
+            this.refreshButton.FlatAppearance.BorderSize = 0;
+            this.refreshButton.FlatStyle = FlatStyle.Flat;
+            this.refreshButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.refreshButton.ForeColor = Color.White;
+            this.refreshButton.Location = new Point(buttonLeft, buttonTop);
+            this.refreshButton.Name = "refreshButton";
+            this.refreshButton.Size = new Size(buttonWidth, buttonHeight);
+            this.refreshButton.TabIndex = 4;
+            this.refreshButton.Text = "Refresh";
+            this.refreshButton.UseVisualStyleBackColor = false;
+            this.refreshButton.Click += new EventHandler(this.refreshButton_Click);
+
+            // closeButton
+            buttonLeft += buttonSpacing;
+            this.closeButton.BackColor = Color.FromArgb(127, 140, 141);
+            this.closeButton.FlatAppearance.BorderSize = 0;
+            this.closeButton.FlatStyle = FlatStyle.Flat;
+            this.closeButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            this.closeButton.ForeColor = Color.White;
+            this.closeButton.Location = new Point(buttonLeft, buttonTop);
+            this.closeButton.Name = "closeButton";
+            this.closeButton.Size = new Size(buttonWidth, buttonHeight);
+            this.closeButton.TabIndex = 5;
+            this.closeButton.Text = "Close";
+            this.closeButton.UseVisualStyleBackColor = false;
+            this.closeButton.Click += new EventHandler(this.closeButton_Click);
+
+            // CustomersForm
+            this.AutoScaleDimensions = new SizeF(6F, 13F);
+            this.AutoScaleMode = AutoScaleMode.Font;
+            this.ClientSize = new Size(1000, 660);
+            this.Controls.Add(this.formPanel);
+            this.Controls.Add(this.buttonPanel);
+            this.Controls.Add(this.topPanel);
+            this.FormBorderStyle = FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
+            this.Name = "CustomersForm";
+            this.StartPosition = FormStartPosition.CenterScreen;
+            this.Text = "Customer Management";
+            this.topPanel.ResumeLayout(false);
+            this.topPanel.PerformLayout();
+            this.formPanel.ResumeLayout(false);
+            this.formPanel.PerformLayout();
+            this.buttonPanel.ResumeLayout(false);
+            this.customerDetailsGroupBox.ResumeLayout(false);
+            this.customerDetailsGroupBox.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.customersDataGridView)).EndInit();
+            this.ResumeLayout(false);
+        }
+    }
+}

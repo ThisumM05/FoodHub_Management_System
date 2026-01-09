@@ -1,0 +1,644 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\FoodHubManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\customersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\customersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\customersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\customersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\database\\foodhubdb_setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\database\\foodhubdb_setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\bikeassignmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\bikeassignmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ridersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ridersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\motorbikesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\motorbikesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ingredientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ingredientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\fooditemsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\fooditemsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\dependentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\dependentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ingredientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ingredientsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\database\\foodhubdb_setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\database\\foodhubdb_setup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\maindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\maindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\maindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\customersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\customersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\fooditemsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\fooditemsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\fooditemsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\fooditemsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ordersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ordersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ordersform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\ridersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\ridersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\motorbikesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\motorbikesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\dependentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\dependentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\bikeassignmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\bikeassignmentsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\reportsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\FoodHubManagement\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\app.config||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\app.config||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|d:\\desktop\\foodhubmanagement\\foodhubmanagement\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA9FA82-1AB7-460F-9FA6-1B6AE255F664}|FoodHubManagement\\FoodHubManagement.csproj|solutionrelative:foodhubmanagement\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\FoodHubManagement\\PROJECT_COMPLETION_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PROJECT_COMPLETION_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\FoodHubManagement\\ENHANCED_PROJECT_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ENHANCED_PROJECT_SUMMARY.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Desktop\\FoodHubManagement\\DATABASE_CONSTRAINT_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DATABASE_CONSTRAINT_FIXES.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DATABASE_CONSTRAINT_FIXES.md",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\DATABASE_CONSTRAINT_FIXES.md",
+              "RelativeDocumentMoniker": "DATABASE_CONSTRAINT_FIXES.md",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\DATABASE_CONSTRAINT_FIXES.md",
+              "RelativeToolTip": "DATABASE_CONSTRAINT_FIXES.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALkAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-07T11:19:01.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomersForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\CustomersForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\CustomersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:09.046Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\DatabaseHelper.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DatabaseHelper.cs",
+              "RelativeToolTip": "FoodHubManagement\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:58:37.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodHubDB_Setup.sql ",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Database\\FoodHubDB_Setup.sql",
+              "RelativeDocumentMoniker": "FoodHubManagement\\Database\\FoodHubDB_Setup.sql",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Database\\FoodHubDB_Setup.sql",
+              "RelativeToolTip": "FoodHubManagement\\Database\\FoodHubDB_Setup.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-07T09:54:10.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\CustomersForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\CustomersForm.cs",
+              "ViewState": "AgIAAKECAAAAAAAAAAAAAKECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:01:29.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ENHANCED_PROJECT_SUMMARY.md",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\ENHANCED_PROJECT_SUMMARY.md",
+              "RelativeDocumentMoniker": "ENHANCED_PROJECT_SUMMARY.md",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\ENHANCED_PROJECT_SUMMARY.md",
+              "RelativeToolTip": "ENHANCED_PROJECT_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-07T11:00:16.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PROJECT_COMPLETION_SUMMARY.md",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\PROJECT_COMPLETION_SUMMARY.md",
+              "RelativeDocumentMoniker": "PROJECT_COMPLETION_SUMMARY.md",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\PROJECT_COMPLETION_SUMMARY.md",
+              "RelativeToolTip": "PROJECT_COMPLETION_SUMMARY.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-07T10:43:46.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\LoginForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:17:27.265Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Form1.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\Form1.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Form1.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:48:06.028Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BikeAssignmentsForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\BikeAssignmentsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\BikeAssignmentsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\BikeAssignmentsForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\BikeAssignmentsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:03.122Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\LoginForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\LoginForm.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:59:13.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\LoginForm.Designer.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\LoginForm.Designer.cs",
+              "RelativeToolTip": "FoodHubManagement\\LoginForm.Designer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:59:02.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IngredientsForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\IngredientsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\IngredientsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\IngredientsForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\IngredientsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:15.307Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RidersForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\RidersForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\RidersForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\RidersForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\RidersForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:40.797Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainDashboard.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\MainDashboard.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\MainDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:18.626Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MotorBikesForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MotorBikesForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\MotorBikesForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MotorBikesForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\MotorBikesForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:29.448Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportsForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\ReportsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\ReportsForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\ReportsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:38.24Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FoodItemsForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\FoodItemsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\FoodItemsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:12.402Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DependentsForm.cs [Design]",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DependentsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\DependentsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DependentsForm.cs [Design]",
+              "RelativeToolTip": "FoodHubManagement\\DependentsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:16:11.09Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrdersForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\OrdersForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\OrdersForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\OrdersForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\OrdersForm.cs",
+              "ViewState": "AgIAAEcCAAAAAAAAAEBVwEsCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:03:20.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomersForm.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\CustomersForm.Designer.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\CustomersForm.Designer.cs",
+              "RelativeToolTip": "FoodHubManagement\\CustomersForm.Designer.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAIBZwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:00:57.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IngredientsForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\IngredientsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\IngredientsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\IngredientsForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\IngredientsForm.cs",
+              "ViewState": "AgIAAD4CAAAAAAAAAAAwwFMCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:05:08.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrdersForm.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\OrdersForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\OrdersForm.Designer.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\OrdersForm.Designer.cs",
+              "RelativeToolTip": "FoodHubManagement\\OrdersForm.Designer.cs",
+              "ViewState": "AgIAACICAAAAAAAAAEBVwCYCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:04:39.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ReportsForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\ReportsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\ReportsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\ReportsForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\ReportsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:05:53.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AboutForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\AboutForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\AboutForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\AboutForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\AboutForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:06:50.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\App.config",
+              "RelativeDocumentMoniker": "FoodHubManagement\\App.config",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\App.config",
+              "RelativeToolTip": "FoodHubManagement\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-07T10:06:36.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-07T10:06:15.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BikeAssignmentsForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\BikeAssignmentsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\BikeAssignmentsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\BikeAssignmentsForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\BikeAssignmentsForm.cs",
+              "ViewState": "AgIAAHMBAAAAAAAAAABRwHYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:05:26.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainDashboard.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\MainDashboard.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.cs",
+              "RelativeToolTip": "FoodHubManagement\\MainDashboard.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAABRwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:00:00.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DependentsForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DependentsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\DependentsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\DependentsForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\DependentsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:05:18.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MotorBikesForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MotorBikesForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\MotorBikesForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MotorBikesForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\MotorBikesForm.cs",
+              "ViewState": "AgIAAEEDAAAAAAAAAABRwEQDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:04:59.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RidersForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\RidersForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\RidersForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\RidersForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\RidersForm.cs",
+              "ViewState": "AgIAAO0CAAAAAAAAAEBVwPECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:04:50.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainDashboard.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\MainDashboard.Designer.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\MainDashboard.Designer.cs",
+              "RelativeToolTip": "FoodHubManagement\\MainDashboard.Designer.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAABRwAoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T09:59:51.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Program.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\Program.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\Program.cs",
+              "RelativeToolTip": "FoodHubManagement\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:03:33.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FoodItemsForm.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\FoodItemsForm.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.cs",
+              "RelativeToolTip": "FoodHubManagement\\FoodItemsForm.cs",
+              "ViewState": "AgIAAEsBAAAAAAAAAABRwE4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:02:46.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FoodItemsForm.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodHubManagement\\FoodItemsForm.Designer.cs",
+              "ToolTip": "D:\\Desktop\\FoodHubManagement\\FoodHubManagement\\FoodItemsForm.Designer.cs",
+              "RelativeToolTip": "FoodHubManagement\\FoodItemsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T10:02:19.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

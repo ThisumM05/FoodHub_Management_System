@@ -1,0 +1,10 @@
+D:\Desktop\FoodHubManagement\FoodHubManagement\bin\Debug\FoodHubManagement.exe
+D:\Desktop\FoodHubManagement\FoodHubManagement\bin\Debug\FoodHubManagement.pdb
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.csproj.AssemblyReference.cache
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.Properties.Resources.resources
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.csproj.GenerateResource.cache
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.csproj.CoreCompileInputs.cache
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.exe
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.pdb
+D:\Desktop\FoodHubManagement\FoodHubManagement\bin\Debug\FoodHubManagement.exe.config
+D:\Desktop\FoodHubManagement\FoodHubManagement\obj\Debug\FoodHubManagement.CustomersForm.resources
